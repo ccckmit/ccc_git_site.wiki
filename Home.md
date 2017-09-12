@@ -7,6 +7,6 @@
 專長          | 寫程式 ( [NodeJS](https://nodejs.org/) + js + C ) , 寫書 ( [Markdown](https://zh.wikipedia.org/wiki/Markdown) )
 聯絡          | ccckmit@gmail.com , [Facebook](https://www.facebook.com/ccckmit)
 帳號          | [Github](https://github.com/ccckmit) , [SlideShare](http://www.slideshare.net/ccckmit/) , [YouTube](https://www.youtube.com/user/ccckmit)
-作品          | [課程](course.md) , [程式](code.md) , [投影片](https://www.slideshare.net/ccckmit/presentations)
+作品          | [課程](course.md) , [程式](../code/) , [投影片](https://www.slideshare.net/ccckmit/presentations)
 
 
