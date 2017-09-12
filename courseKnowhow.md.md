@@ -17,5 +17,5 @@
 * 必須會用 [markdown] 語法撰寫文件
 
 [markdown]:markdown.md
-[github]:github.md
+[github]:https://github.com/
 [git]:git.md
