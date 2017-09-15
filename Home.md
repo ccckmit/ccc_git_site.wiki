@@ -8,5 +8,4 @@
 聯絡          | ccckmit@gmail.com , [Facebook](https://www.facebook.com/ccckmit)
 帳號          | [Github](https://github.com/ccckmit) , [SlideShare](http://www.slideshare.net/ccckmit/) , [YouTube](https://www.youtube.com/user/ccckmit)
 作品          | [課程](course.md) , [程式](../code/) , [投影片](https://www.slideshare.net/ccckmit/presentations)
-
-
+知識          | [電腦](computer.md) , [程式](code.md) , [其他](other.md)
