@@ -27,3 +27,8 @@ YouTube + OBS 直播螢幕畫面
 
 注意： YouTube 的直播金鑰是固定的，記得別洩漏。
 
+## 演講中的發問討論
+
+* https://www.sli.do/
+* [演講中有人想發問怎麼辦？用 sli.do 聽見參加者的心聲！！](https://blog.accupass.com/use-sli-do-give-voice-to-your-audience.html)
+
