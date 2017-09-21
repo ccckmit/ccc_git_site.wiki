@@ -34,9 +34,14 @@ YouTube + OBS 直播螢幕畫面
 
 ## git 架站
 
-# Gitpub -- 用 github 線上編輯並架站的快速系統
-
 * 展示 :  <https://rawgit.com/cccnqu/ccc/master/pub.html#main.md>
 * 特定版本：  <https://cdn.rawgit.com/cccnqu/ccc/0ed60ef/pub.html#main.md>
 * 經由：  <https://rawgit.com/>
 
+## MAC
+
+螢幕快照： https://support.apple.com/zh-tw/HT201361
+
+1. 按下 Shift-Command-4。指標會變為十字線。
+2. 將十字線移至想要開始拍攝螢幕快照之處，然後拖移以選擇區域。
+    * 拖移時，可以按住 Shift、Option 或空白鍵以更改所選區域的移動方式。
