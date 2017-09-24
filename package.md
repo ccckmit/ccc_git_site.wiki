@@ -8,6 +8,7 @@
   * https://github.com/scotch-io/easy-node-authentication/tree/facebook
 * [koa-passport usage example (github)](https://github.com/rkusa/koa-passport-example/blob/master/server.js)
   * https://github.com/rkusa/koa-passport
+* http://www.zev23.com/2014/03/koajs-tutorial-authenticate-with.html
 
 ## server logger (morgan)
 
