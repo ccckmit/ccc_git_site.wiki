@@ -13,3 +13,5 @@
 * Nock - A HTTP mocking and expectations library for Node.js
   * https://github.com/node-nock/nock
   * https://scotch.io/tutorials/nodejs-tests-mocking-http-requests
+* Sinon.js -- Standalone test spies, stubs and mocks for JavaScript
+  * http://sinonjs.org/
