@@ -5,6 +5,7 @@
   * https://github.com/scotch-io/easy-node-authentication/tree/local
 * [Easy Node Authentication: Facebook](https://scotch.io/tutorials/easy-node-authentication-facebook)
   * https://github.com/scotch-io/easy-node-authentication/tree/facebook
+* [koa-passport usage example https://github.com/rkusa/koa-passport (github)](https://github.com/rkusa/koa-passport-example/blob/master/server.js)
 
 ## server logger (morgan)
 
