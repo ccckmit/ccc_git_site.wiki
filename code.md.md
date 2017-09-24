@@ -16,3 +16,8 @@
 
 * [Jserv -- C02: phonebook](https://hackmd.io/s/HJJUmdXsZ)
   * 習題：用來理解 cache 對 C 語言效能的影響。
+
+## OpenSource License
+
+* [如何选择开源许可证？](http://www.ruanyifeng.com/blog/2011/05/how_to_choose_free_software_licenses.html)
+
