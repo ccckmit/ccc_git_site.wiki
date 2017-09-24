@@ -11,3 +11,8 @@
 
 * [JavaScript 全栈工程师培训教程](http://www.ruanyifeng.com/blog/2016/11/javascript.html)
 * [大型网站技术架构-入门梳理](http://brianway.github.io/2017/01/18/reading-note-architecture-design/)
+
+## C
+
+* [Jserv -- C02: phonebook](https://hackmd.io/s/HJJUmdXsZ)
+  * 習題：用來理解 cache 對 C 語言效能的影響。
