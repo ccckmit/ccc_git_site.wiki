@@ -4,6 +4,8 @@
 
 ## MicroService
 
+* http://senecajs.org/
+  * https://github.com/senecajs/seneca
 * https://github.com/Crizstian/cinema-microservice
   * [Build a NodeJS cinema API Gateway and deploying it to Docker (part 1)](https://medium.com/@cramirez92/build-a-nodejs-cinema-microservice-and-deploying-it-with-docker-part-1-7e28e25bfa8b)
   * [Build a NodeJS cinema API Gateway and deploying it to Docker (part 2)](https://medium.com/@cramirez92/build-a-nodejs-cinema-microservice-and-deploying-it-with-docker-part-2-e05cc7b126e0)
