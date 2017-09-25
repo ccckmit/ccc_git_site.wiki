@@ -46,6 +46,11 @@ YouTube + OBS 直播螢幕畫面
 2. 將十字線移至想要開始拍攝螢幕快照之處，然後拖移以選擇區域。
     * 拖移時，可以按住 Shift、Option 或空白鍵以更改所選區域的移動方式。
 
+## ERP
+
+* https://www.ecounterp.com/
+  * [ECOUNT Taiwan](https://www.ecount.com.tw/)
+
 ## linux 運維
 
 http://study.oldboyedu.com/sysConfigItem/selectDetail/164962
