@@ -3,4 +3,4 @@
 * [程式集](https://github.com/cccnqu/ccc/)
 * [投影片](slide.md)
 * [修課須知](courseKnowhow.md)
-* [NodeJS](nodejs.md)
+* [Javascript](javascript.md)
