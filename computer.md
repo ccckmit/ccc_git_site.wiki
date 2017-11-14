@@ -2,7 +2,7 @@
 -------------------------|-------------------------------------------------------------
 [javascript](javascript) | [node.js](nodejs) / [electron](electron) / [koa](koa) / [package](package) / [architecture](architecture)
 [C](c) | [basic](basic) / [linux](linux) / [embedded](embedded) 
-[database](database) | [mongodb](mongodb) / [postgreSql](postgreSql)
+[database](database) | [mongodb](mongodb) / [postgreSql](postgresql)
 [程式](code) | [git](git) / [人工智慧](ai) / [軟體工程](se) / [開放原始碼](opensource) 
 [軟體](software) | [區塊鏈](blockchain)
 [硬體](hardware) | [PC](pc) / [手機](phone) / [iMAC](imac) / [計算機結構](co) / 
