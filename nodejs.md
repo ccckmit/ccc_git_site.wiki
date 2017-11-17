@@ -6,7 +6,8 @@
   * http://rendrjs.github.io/
 * [node直出与同构javascript](http://sheilacat.github.io/node-straight-out/)
 * [IMVC（同構 MVC）的前端實踐](https://kknews.cc/zh-tw/tech/gvjzbpy.html)
-* https://github.com/nuxt/nuxt.js
+* https://nuxtjs.org/
+  * https://github.com/nuxt/nuxt.js
   * Vue.js 的前後端同構框架
 
 ## 專案建置
