@@ -4,6 +4,7 @@
 
 * [同构 JavaScript 应用 —— Web 世界的未来？](http://www.jcodecraeer.com/a/javascript/2015/0311/2583.html)
   * http://rendrjs.github.io/
+* [node直出与同构javascript](http://sheilacat.github.io/node-straight-out/)
 
 ## 專案建置
 * [該把 makefile 請回來了](https://medium.com/@CQD/%E8%A9%B2%E6%8A%8A-makefile-%E8%AB%8B%E5%9B%9E%E4%BE%86%E4%BA%86-a092f9d2a36f)
