@@ -44,6 +44,12 @@ $ git config --global user.email johndoe@example.com
 
 更詳細的設定內容請參考： [ProGit: 1.5 開始 - 初次設定Git](https://git-scm.com/book/zh-tw/v1/%E9%96%8B%E5%A7%8B-%E5%88%9D%E6%AC%A1%E8%A8%AD%E5%AE%9AGit)
 
+## github releases
+
+你可以設定釋出某些版本，只要在 <user>/<repo>/releases 的網址上按幾下，填個資料就行了。
+
+* https://github.com/ccckmit/bookApp/releases
+
 ## 參考書籍
 
 * [ProGit 中文版](https://git-scm.com/book/zh-tw/v1)
