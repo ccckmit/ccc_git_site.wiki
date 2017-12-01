@@ -6,5 +6,5 @@
 [程式](code) | [JavaScript](javascript) / [C](c) / [Kotlin](kotlin) / [C#](csharp) / [Go](go) / [Python](python)
 [軟體](software) | [git](git) / [資料庫](database)  / [區塊鏈](blockchain) / [開放原始碼](opensource)
 [硬體](hardware) | [PC](pc) / [手機](phone) / [iMac](imac) / 
-[網路](network) | [有線](wired) / [無線](wireless) / [Internet](internet) / [Web](web)
+[網路](network) | [有線](wired) / [無線](wireless) / [Internet](internet) / [Web](web) / [搜尋](search)
 [系統](system) | [PC](pc) / [Windows](windows) / [Mac](mac) / [iOS](ios) / [Android](android)
